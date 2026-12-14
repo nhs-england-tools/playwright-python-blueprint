@@ -520,9 +520,9 @@ pytest-playwright[base-url]==0.10.0 \
     # via
     #   -r requirements.txt
     #   pytest-playwright-axe
-pytest-playwright-axe==4.14.0 \
-    --hash=sha256:1e2744fe8b7a21e3ed77be6bd08036322167a9202c82139f3332c385f63e1b4d \
-    --hash=sha256:b8eed34ac17e1c1094983eaef97687e65b3e0c5a0de0257b8b34cc05430a07ca
+pytest-playwright-axe==4.14.1 \
+    --hash=sha256:8717b66946ad81c8410aff9a99493a1bd4e4c191e609c55aad96409d46b13754 \
+    --hash=sha256:f572c5f6183c934159038e1d93bfd42ed3884836fb219c5e26d7034977867660
     # via -r requirements.txt
 python-dotenv==1.2.4 \
     --hash=sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc \
